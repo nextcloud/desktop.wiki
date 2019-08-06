@@ -22,4 +22,4 @@
 
 ## Future
 
-:crystal_ball: [Roadmap](https://github.com/nextcloud/desktop/wiki/Desktop-Client-Roadmap) <br>
+:crystal_ball: [Roadmap](https://github.com/nextcloud/desktop/milestones?direction=asc&sort=due_date&state=open)
