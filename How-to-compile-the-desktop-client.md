@@ -4,13 +4,11 @@
 
 You have two possibilities to clone the repo. 
 
-First option is As [remote URL](https://help.github.com/en/articles/which-remote-url-should-i-use) you can choose between cloning with HTTPS URL's, which is recommended or cloning with SSH URL's. 
+First option is as [remote URL](https://help.github.com/en/articles/which-remote-url-should-i-use) -- you can choose between cloning with HTTPS (which is recommended) or with SSH. 
 
 [https://github.com/nextcloud/desktop.git](https://github.com/nextcloud/desktop.git)
 
-When you don't have SSH key added to your GitHub account, than use HTTPS. 
-
-When you no part of the nextcloud organisation, clone with HTTPS:
+If you don't have an SSH key added to your GitHub account, or are not part of the Nextcloud Github organisation, clone with HTTPS:
 
 ```
 $ git clone git@github.com:nextcloud/desktop.git
