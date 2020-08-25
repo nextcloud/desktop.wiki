@@ -4,6 +4,7 @@
 
 - [Get Nextcloud](https://nextcloud.com/install/)
 - [Read the Documentation](https://docs.nextcloud.com/)
+- [Read the Code of Conduct](https://nextcloud.com/contribute/code-of-conduct/)
 - [Get Support](https://nextcloud.com/support/)
 - [Contribute](https://nextcloud.com/contribute/)
 
