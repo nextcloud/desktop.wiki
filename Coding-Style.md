@@ -24,6 +24,16 @@ When possible use algorithms from the STL or Qt. For example use `std::copy_if` 
 
 `QSharedPointer` should be used instead of `std::shared_ptr`. However, it is okay to use a STL smart pointer if there is no equivalent in Qt, like `std::unique_ptr`.
 
+## Accessors and Properties
+
+Assuming a member named `_value` in a class inheriting from QObject, it is common to expect the following:
+ * a `Q_PROPERTY` named `value` (with the `NOTIFY` part referring to the signal if it applies);
+ * a getter `type value() const`;
+ * a setter `void setValue(type value)`
+ * a signal `void valueChanged(type value)`
+
+Note that if the type of `_value` is bool, then the getter is expected to be named `isValue()` and not `value()`.
+
 ## Unit Tests
 
 Names of unit tests should follow the scheme proposed by Roy Osherove in his book [The Art of Unit Testing](https://www.artofunittesting.com/). The general scheme is:
