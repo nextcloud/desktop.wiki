@@ -2,9 +2,9 @@
 
 ## General
 
-The coding style of the project is based on the coding style of [QT](https://www.qt.io/). An overview of this coding style can be found here:
-- [QT Coding Conventions](https://wiki.qt.io/Coding_Conventions)
-- [QT Coding Style](https://wiki.qt.io/Qt_Coding_Style)
+The coding style of the project is based on the coding style of [Qt](https://www.qt.io/). An overview of this coding style can be found here:
+- [Qt Coding Conventions](https://wiki.qt.io/Coding_Conventions)
+- [Qt Coding Style](https://wiki.qt.io/Qt_Coding_Style)
 
 **Important:** Note that like the [KDE Frameworks Coding Style](https://community.kde.org/Policies/Frameworks_Coding_Style) we have one exception on top of the Qt one: we use curly braces even when the body of a conditional statement contains only one line.
 
@@ -14,15 +14,15 @@ Member variables should be prefixed with a underscore. For example write `_myCla
 
 ## STL
 
-When possible use data structures from QT. For example use `QVector` instead of `std::vector`.
+When possible use data structures from Qt. For example use `QVector` instead of `std::vector`.
 
 ## Algorithms
 
-When possible use algorithms from the STL or QT. For example use `std::copy_if` instead of coding it by hand.
+When possible use algorithms from the STL or Qt. For example use `std::copy_if` instead of coding it by hand.
 
 ## Smart Pointers
 
-`QSharedPointer` should be used instead of `std::shared_ptr`. However, it is okay to use a STL smart pointer if there is no equivalent in QT, like `std::unique_ptr`.
+`QSharedPointer` should be used instead of `std::shared_ptr`. However, it is okay to use a STL smart pointer if there is no equivalent in Qt, like `std::unique_ptr`.
 
 ## Unit Tests
 
