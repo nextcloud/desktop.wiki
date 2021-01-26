@@ -38,6 +38,14 @@ Assuming a member named `_value` in a class inheriting from QObject, it is commo
 
 Note that if the type of `_value` is bool, then the getter is expected to be named `isValue()` and not `value()`.
 
+## Favor return by value
+
+One should return from functions by value, for instance: `QVector<int> computeValues();`
+
+Returning references or const references should be the exception not the rule. Similarly values should be received by value not by reference: `const auto values = computeValues();`
+
+Although `const auto &values = computeValues();` is semantically correct it looks foreign in the code base. We favor consistency.
+
 ## Unit Tests
 
 Names of unit tests should follow the scheme proposed by Roy Osherove in his book [The Art of Unit Testing](https://www.artofunittesting.com/). The general scheme is:
