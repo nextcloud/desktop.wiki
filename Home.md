@@ -10,6 +10,7 @@
 
 :building_construction: [How to run the desktop client on Visual Studio Community 2017 15.7.5](https://github.com/nextcloud/desktop/wiki/How-to-run-the-desktop-client-on-Visual-Studio)
 
+:bug: [How to manage issues](https://github.com/nextcloud/desktop/wiki/How-to-manage-issues)
 
 ## Download 
 
