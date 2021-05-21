@@ -12,6 +12,8 @@
 
 :bug: [How to manage issues](https://github.com/nextcloud/desktop/wiki/How-to-manage-issues)
 
+:checkered_flag: [How to manage Pull Requests](https://github.com/nextcloud/desktop/wiki/How-to-manage-pull-requests)
+
 ## Download 
 
 :new: [Virtual Drive tech preview for Windows](https://github.com/nextcloud/desktop/releases/tag/techpreview-v1)
