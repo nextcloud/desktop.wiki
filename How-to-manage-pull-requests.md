@@ -2,6 +2,8 @@
 
 Use of `draft` state is highly encouraged such that we can give early feedback (apply to all contributors).
 
+To give an example, as soon as some code can be shown, open a Pull Request and push your code. Keep it as a draft such that we know that more work is needed but people can start offering early feedback.
+
 ## Review States
 
 A review is going through different states. Those are the following:
