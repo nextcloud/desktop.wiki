@@ -14,6 +14,8 @@
 
 :checkered_flag: [How to manage Pull Requests](https://github.com/nextcloud/desktop/wiki/How-to-manage-pull-requests)
 
+:lock: [Backport to stable branches policy](https://github.com/nextcloud/desktop/wiki/Backport-policy-stable-branches)
+
 ## Download 
 
 :new: [Virtual Drive tech preview for Windows](https://github.com/nextcloud/desktop/releases/tag/techpreview-v1)
