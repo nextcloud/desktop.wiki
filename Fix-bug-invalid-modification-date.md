@@ -15,6 +15,12 @@ export db_table="$5"
 export web_user="$6"
 export action="${7:-list}"
 
+if [ ! -f './occ' ]
+then
+	echo "./occ does not exist. Please run from nextcloud folder."
+	exit 1
+fi
+
 if [ "${data_dir:0:1}" != "/" ]
 then
 	echo "data_dir must be absolute."
