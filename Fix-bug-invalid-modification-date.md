@@ -12,3 +12,9 @@ To call this script follow those steps:
 If you call it with `list` last argument it should generate a list of the files with invalid modification date.
 
 If you call it with `fix` last argument it fixes all files and server database.
+
+As a last step it is necessary to scan the files on the storage.
+
+```
+sudo -u www-data php <path to nextcloud install>/occ files:scan --all
+```
