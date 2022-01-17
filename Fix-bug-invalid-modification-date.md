@@ -25,5 +25,5 @@ sudo -u www-data php <path to nextcloud install>/occ files:scan --all
 
 If you use group folders feature, you also need to run a specific script to also scan files in the group folders:
 ```
-sudo -u www-data ./scanGroupFolders.sh
+sudo -u www-data ./scan_group_folders.sh
 ```
