@@ -2,7 +2,7 @@ We provide the following script to help recovery of server state due to the bug 
 
 [script for server side fixing of invalid dates (called `solvable_files.sh`)](https://raw.githubusercontent.com/nextcloud-gmbh/mtime_fixer_tool_kit/master/solvable_files.sh)
 
-[script for server side scan of group folders (called `scanGroupFolders.sh`)](https://raw.githubusercontent.com/nextcloud-gmbh/mtime_fixer_tool_kit/master/scanGroupFolders.sh)
+[script for server side scan of group folders (called `scan_group_folders.sh`)](https://raw.githubusercontent.com/nextcloud-gmbh/mtime_fixer_tool_kit/master/scan_group_folders.sh)
 
 Please always use the latest version.
 
