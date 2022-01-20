@@ -3,7 +3,7 @@
 ## General
 - OpenSSL 1.1.x
 - QtKeychain (https://github.com/frankosterfeld/qtkeychain)
-- Qt 5.12
+- Qt 5.15
 - zlib
 - CMake
 - A C++14 compiler
@@ -34,7 +34,6 @@ For Dolphin integration:
 - brew
 - OpenSSL 1.1.x (brew install openssl@1.1)
 - QtKeychain (brew install qtkeychain)
-- Qt 5.12
 
 
 
