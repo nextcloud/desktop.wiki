@@ -29,3 +29,6 @@ sudo -u www-data ./scan_group_folders.sh
 ```
 
 In case affected files from group folders are in the trash bin or are old versionned files thay may not have the correct state in the server database. In that situation you can run the following script to fix database state:
+```
+./fix_group_folders.sh <path to storage folder without trailing /> <mysql|pgsql> <database host> <database user> <database password> <database name>
+```
