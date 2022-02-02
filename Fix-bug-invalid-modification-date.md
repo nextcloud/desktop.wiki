@@ -27,3 +27,5 @@ If you use group folders feature, you also need to run a specific script to also
 ```
 sudo -u www-data ./scan_group_folders.sh
 ```
+
+In case affected files from group folders are in the trash bin or are old versionned files thay may not have the correct state in the server database. In that situation you can run the following script to fix database state:
