@@ -9,7 +9,7 @@ Please always use the latest version.
 To call this script follow those steps:
 
 1. Copy the file in nextcloud folder on server
-2. Call it with the following arguments: `./solvable_files.sh <path to storage folder without trailing /> <mysql|pgsql> <database host> <database user> <database password> <database name> <user of the webserver> <list|fix> <noscan|scan>`
+2. Call it with the following arguments: `./solvable_files.sh <path to storage folder without trailing /> <mysql|pgsql> <database host> <database user> <database password> <database name> <list|fix> <noscan|scan>`
 
 If you call it with `list` argument it should generate a list of the files with invalid modification date.
 
