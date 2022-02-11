@@ -1,10 +1,10 @@
-# Is there a good reason for making this change?
+## Is there a good reason for making this change?
 Change for the sake of change is never a good thing! When submitting a pull request, please provide good reasoning for your changes. This will make it much more likely for reviewers to eventually approve your PR.
 
-# Does your pull request description adequately explain what changes are being made?
+## Does your pull request description adequately explain what changes are being made?
 An explanation of what your PR changes will make the lives of reviewers much easier. We don't need you to write extensive documentation about your changes, but a basic overview will be much appreciated.
 
-# Are there any screenshots showing changes to the user interface?
+## Are there any screenshots showing changes to the user interface?
 It is often very difficult to tell what has been changed visually just by looking at the code. If you are modifying any of the UI components of the desktop client, please provide a screenshot!
 
 ## For user interface changes, has a member of the design team approved the changes?
