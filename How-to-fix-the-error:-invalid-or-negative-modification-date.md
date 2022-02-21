@@ -1,34 +1,52 @@
-We provide the following script to help recovery of server state due to the bug generating invalid modification date for files stored on server:
+### 🐞 About the error "Could not update metadata due to invalid modified time"
 
-[script for server side fixing of invalid dates (called `solvable_files.sh`)](https://raw.githubusercontent.com/nextcloud-gmbh/mtime_fixer_tool_kit/master/solvable_files.sh)
+- The error is visible on the desktop client interface and in the logs: **Could not update metadata due to invalid modified time**.
+- The bug was introduced in the **Desktop client 3.4.0**. Currently, all known issues are **resolved with version 3.4.2**, except for one issue that only occurs in combination with the community build of Nextcloud, version 23.
 
-[script for server side scan of group folders (called `scan_group_folders.sh`)](https://raw.githubusercontent.com/nextcloud-gmbh/mtime_fixer_tool_kit/master/scan_group_folders.sh)
+***
 
-Please always use the latest version.
+⚠️ Before you proceed ⚠️ 
+1. You do not need to put the server in maintenance mode.
+2. You do not need to make a backup of your database, however backups are always recommended as a regular practice.
+3. Make sure to be running the latest desktop client. See https://github.com/nextcloud/desktop/releases.
+4. Please always use the latest version of the scripts. See https://github.com/nextcloud-gmbh/mtime_fixer_tool_kit.
 
-To call this script follow those steps:
+***
 
-1. Copy the file in nextcloud folder on server
-2. Call it with the following arguments: `./solvable_files.sh <path to storage folder without trailing /> <mysql|pgsql> <database host> <database user> <database password> <database name> <list|fix> <noscan|scan>`
+### 🔧 How to fix it
 
-If you call it with `list` argument it should generate a list of the files with invalid modification date.
+We provide the following **scripts** to help with the recovery of the server state.
 
-If you call it with `fix` argument it fixes all files and server database.
+#### Files stored on the server:
 
-If you call it with `scan` argument it automatically triggers a scan of each modified file.
+1. [Script for server side fixing of invalid dates (`solvable_files.sh`)](https://raw.githubusercontent.com/nextcloud-gmbh/mtime_fixer_tool_kit/master/solvable_files.sh)
+   - Copy the file to the `nextcloud` folder on the server.
+   - `chmod a+x solvable_files.sh`
+   - Call it with the following arguments:<br>
+ `./solvable_files.sh <path to storage folder without trailing /> <mysql|pgsql> <database host> <database user> <database password> <database name> <list|fix> <noscan|scan>`
+     - If you call it with the `list` argument: it will  generate a list of the files with invalid modification date.
+     - If you call it with the `fix` argument: it will fix all the files and the server database.
+     - If you call it with the `scan` argument: it will automatically trigger a scan of each modified file.
+     - As a last step it is necessary to scan the files on the storage (unless you used the `scan` argument):<br>
+     ```sudo -u www-data php <path to nextcloud install>/occ files:scan --all```
 
-As a last step it is necessary to scan the files on the storage (unless you used the `scan` last argument).
+#### Files stored in Group Folders:
 
-```
-sudo -u www-data php <path to nextcloud install>/occ files:scan --all
-```
+If you use the **group folders feature**, we provide the following scripts to help with the recovery of the **files located in group folders**:
 
-If you use group folders feature, you also need to run a specific script to also scan files in the group folders:
-```
-sudo -u www-data ./scan_group_folders.sh
-```
+1. [Script to scan files in the group folders (`scan_group_folders.sh`)](https://raw.githubusercontent.com/nextcloud-gmbh/mtime_fixer_tool_kit/master/scan_group_folders.sh)
+   - Copy the file to the `nextcloud` folder on the server.
+   - `chmod a+x scan_group_folders.sh`
+   - Run the script:<br>
+    `sudo -u <www-data|apache> ./scan_group_folders.sh`
 
-In case affected files from group folders are in the trash bin or are old versionned files thay may not have the correct state in the server database. In that situation you can run the following script to fix database state:
-```
-./fix_group_folders.sh <path to storage folder> <mysql|pgsql> <database host> <database user> <database password> <database name>
-```
+2. [Script to fix the database state in case the affected files from group folders **are in the trash bin or are old versioned files that may not have the correct state in the server database** (`fix_group_folders.sh`)](https://raw.githubusercontent.com/nextcloud-gmbh/mtime_fixer_tool_kit/master/fix_group_folders.sh)
+   - Copy the file to the `nextcloud` folder on the server.
+   - `chmod a+x fix_group_folders.sh`
+   - Call it with the following arguments:<br>
+    `./fix_group_folders.sh <path to storage folder> <mysql|pgsql> <database host> <database user> <database password> <database name>`
+
+#### Files stored in an External Storage:
+
+For **files located in an external storage like S3**, the fix is only necessary in the database by updating the `mtime` to a valid value:<br>
+``` UPDATE oc_filecache SET mtime=1645452423, storage_mtime=1645452423 where mtime < 86400;```
