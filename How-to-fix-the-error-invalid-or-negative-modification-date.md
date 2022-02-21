@@ -13,7 +13,7 @@ The bug was introduced in the **Desktop client 3.4.0**. Currently, all known iss
   2. You do not need to put the server in maintenance mode.
   3. You do not need to make a backup of your database, however backups are always recommended as a regular practice.
   4. Make sure to be running the [latest desktop client](https://github.com/nextcloud/desktop/releases).
-  5. Please always use the latest version of the [scripts](https://github.com/nextcloud-gmbh/mtime_fixer_tool_kit).
+  5. Make sure to use the latest version of the [scripts](https://github.com/nextcloud-gmbh/mtime_fixer_tool_kit).
 
 
 ## 🔧 How to fix it
