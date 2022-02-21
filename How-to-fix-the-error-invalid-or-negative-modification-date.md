@@ -8,18 +8,17 @@ The bug was introduced in the **Desktop client 3.4.0**. Currently, all known iss
 `SELECT COUNT(*) FROM oc_filecache WHERE mtime < 86400;`
 
 
-⚠️ Before you proceed ⚠️ 
+### ⚠️ Before you proceed
   1. Note that recovering the exact modification time requires restoring backups which may be impractical if the files have been modified already.
   2. You do not need to put the server in maintenance mode.
   3. You do not need to make a backup of your database, however backups are always recommended as a regular practice.
-  4. Make sure to be running the latest desktop client. See https://github.com/nextcloud/desktop/releases.
-  5. Please always use the latest version of the scripts. See https://github.com/nextcloud-gmbh/mtime_fixer_tool_kit.
-
+  4. Make sure to be running the [latest desktop client](https://github.com/nextcloud/desktop/releases).
+  5. Please always use the latest version of the [scripts](https://github.com/nextcloud-gmbh/mtime_fixer_tool_kit).
 
 
 ## 🔧 How to fix it
 
-We provide the following **scripts** to help with the recovery of the server state.
+We provide the following **[scripts](https://github.com/nextcloud-gmbh/mtime_fixer_tool_kit)** to help with the recovery of the server state.
 
 ### Files stored on the server
 
