@@ -53,3 +53,13 @@ If you use the **group folders feature**, we provide the following scripts to he
 
 For **files located in an external storage like S3**, the fix is only necessary in the database by updating the `mtime` to a valid value:<br>
 ``` UPDATE oc_filecache SET mtime=1645452423, storage_mtime=1645452423 where mtime < 86400;```
+
+## 👀 How to check if all files were fixed
+
+This script lists **files that can not be fixed by the [`solvable_files.sh`](https://raw.githubusercontent.com/nextcloud-gmbh/mtime_fixer_tool_kit/master/solvable_files.sh) script**:
+
+1. [Script to compare files found in the database with files found in on the server's file system and prints the diff (`unsolvable_files.sh`)](https://raw.githubusercontent.com/nextcloud-gmbh/mtime_fixer_tool_kit/master/unsolvable_files.sh)
+   - Copy the file to the `nextcloud` folder on the server.
+   - `chmod a+x unsolvable_files.sh`
+   - Call it with the following arguments:<br>
+    `./unsolvable_files.sh <data_dir> <mysql|pgsql> <db_host> <db_user> <db_pwd> <db_name>`
