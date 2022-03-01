@@ -1,6 +1,15 @@
 ## 🐞 About the error "Could not update metadata due to invalid modified time"
 
-The bug was introduced in the **Desktop client 3.4.0**. Currently, all known issues are **resolved with version 3.4.2**, except for one issue that only occurs in combination with the **community build of Nextcloud, version 23**.
+The bug was introduced in the **Desktop client 3.4.0**.
+
+This bug is leading the client to loose the correct modification time of files and overwrite it with an invalid date (0 seconds since epoch).
+This will trigger the upload of those files to the server that might not check that the modification time is and accept invalid modification time.
+
+There are two problems with that:
+- the user is loosing the modification time metadata of files
+- the desktop client sync engine does not work properly in that situation and desktop clients might be unable to sync anymore. They might try infinitely to sync those files because this invalid dates trigger continuous synchronization.
+
+Those set of bugs in the desktop client might also lead to the desktop client pushing modification time in far future for those files affected by this bug.
 
 ### How to figure out if you have been affected by it
 - If your systems have been affected by the invalid metadata issue in **desktop client 3.4.0**, the error might be visible on the desktop client interface and in the logs: **Could not update metadata due to invalid modified time**.
