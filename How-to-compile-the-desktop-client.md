@@ -146,15 +146,6 @@ cd ../..
 ```
 Now you can build two separate app packages of the desktop client (one for x86_64 and one for arm64) and then merge the binaries of these two app packages together to get a universal app package.
 
-### Generate the build files:
-```
-$ cd build
-$ cmake .. -DCMAKE_INSTALL_PREFIX=~/nextcloud-desktop-client -DCMAKE_BUILD_TYPE=Debug 
-```
-
-### Compile and install:
-```
-$ make install
-```
+Here is the script to compile, build, sign and notarize the package: [build.sh](https://github.com/nextcloud/client-building/blob/master/osx/daily/build.sh)
 
 
