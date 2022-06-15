@@ -13,6 +13,7 @@ Those set of bugs in the desktop client might also lead to the desktop client pu
 
 ### How to figure out if you have been affected by it
 - If your systems have been affected by the invalid metadata issue in **desktop client 3.4.0**, the error might be visible on the desktop client interface and in the logs: **Could not update metadata due to invalid modified time**.
+- If you already had upgraded top a **newer release**, the error might be visible on the desktop client interface and in the logs: **Cannot sync due to invalid modification time**.
 - You can find the affected files in your database using a SQL query:<br>
 `SELECT COUNT(*) FROM oc_filecache WHERE mtime < 86400;`
 
