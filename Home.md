@@ -16,6 +16,8 @@
 
 :lock: [Backport to stable branches policy](https://github.com/nextcloud/desktop/wiki/Backport-policy-stable-branches)
 
+:bug: [How to debug the embedded Qt WebEngine](https://github.com/nextcloud/desktop/wiki/How-to-debug-qt-webengine)
+
 ## Download 
 
 :new: [Virtual Drive tech preview for Windows](https://github.com/nextcloud/desktop/releases/tag/techpreview-v1)
