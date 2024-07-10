@@ -20,8 +20,6 @@
 
 ## Download 
 
-:new: [Virtual Drive tech preview for Windows](https://github.com/nextcloud/desktop/releases/tag/techpreview-v1)
-
 :incoming_envelope: [Latest release](https://github.com/nextcloud/desktop/releases)
 
 :high_brightness: [Daily Builds](https://github.com/nextcloud/desktop/wiki/Daily-Builds)
