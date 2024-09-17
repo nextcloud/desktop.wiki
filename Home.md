@@ -8,6 +8,7 @@
 
 ## Download 
 - :incoming_envelope: [Latest release](https://github.com/nextcloud-releases/desktop/releases)
+- :sun_with_face: [Daily master builds](https://download.nextcloud.com/desktop/daily)
 
 ## Milestones
 - :crystal_ball: [Roadmap](https://github.com/nextcloud/desktop/milestones?direction=asc&sort=due_date&state=open)
