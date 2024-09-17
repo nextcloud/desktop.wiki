@@ -1,30 +1,32 @@
-## :books: Welcome to the desktop client wiki!
-
-- Don't forget the read the :memo: [README](https://github.com/nextcloud/desktop/blob/master/README.md) of the project  :desktop_computer: first !
-
-## Howtos
-
-:hammer: [System requirements for compiling the desktop client](https://github.com/nextcloud/desktop/wiki/System-requirements-for-compiling-the-desktop-client)
-
-:wrench: [How to compile the desktop client on Linux, Mac and Windows](https://github.com/nextcloud/desktop/wiki/How-to-compile-the-desktop-client)
-
-:building_construction: [How to run the desktop client on Visual Studio Community 2017 15.7.5](https://github.com/nextcloud/desktop/wiki/How-to-run-the-desktop-client-on-Visual-Studio)
-
-:bug: [How to manage issues](https://github.com/nextcloud/desktop/wiki/How-to-manage-issues)
-
-:checkered_flag: [How to manage Pull Requests](https://github.com/nextcloud/desktop/wiki/How-to-manage-pull-requests)
-
-:lock: [Backport to stable branches policy](https://github.com/nextcloud/desktop/wiki/Backport-policy-stable-branches)
-
-:bug: [How to debug the embedded Qt WebEngine](https://github.com/nextcloud/desktop/wiki/How-to-debug-qt-webengine)
+# :desktop_computer: The desktop client
+- :books: Don't forget the read the :memo: [README](https://github.com/nextcloud/desktop/blob/master/README.md) of the project first !
+- :hammer: [How to build the desktop client on Windows](https://github.com/nextcloud/desktop-client-blueprints/)
+- :bug: [How to manage issues](https://github.com/nextcloud/desktop/wiki/How-to-manage-issues)
+- :checkered_flag: [How to manage Pull Requests](https://github.com/nextcloud/desktop/wiki/How-to-manage-pull-requests)
+- :lock: [Backport to stable branches policy](https://github.com/nextcloud/desktop/wiki/Backport-policy-stable-branches)
+- :bug: [How to debug the embedded Qt WebEngine](https://github.com/nextcloud/desktop/wiki/How-to-debug-qt-webengine)
 
 ## Download 
+- :incoming_envelope: [Latest release](https://github.com/nextcloud-releases/desktop/releases)
 
-:incoming_envelope: [Latest release](https://github.com/nextcloud/desktop/releases)
+## Milestones
+- :crystal_ball: [Roadmap](https://github.com/nextcloud/desktop/milestones?direction=asc&sort=due_date&state=open)
 
-:high_brightness: [Daily Builds](https://github.com/nextcloud/desktop/wiki/Daily-Builds)
+## Nextcloud 
+[Nextcloud](https://nextcloud.com) is an open source project and an open company. That means it is yours to make a difference!
+
+## Learn more and join our community
+- [Get Nextcloud](https://nextcloud.com/install/)
+- [Read the Documentation](https://docs.nextcloud.com/)
+- [Read the Code of Conduct](https://nextcloud.com/contribute/code-of-conduct/)
+- [Get Support](https://nextcloud.com/support/)
+- [Contribute](https://nextcloud.com/contribute/)
+
+Enterprise? Public Sector or Education user? You may want to have a look into our [**Enterprise Support Subscriptions**](https://nextcloud.com/enterprise/).
+
+## Get in touch
+- [:clipboard: Forum](https://help.nextcloud.com)
+- [:busts_in_silhouette: Facebook](https://facebook.com/Nextclouders)
+- [:hatching_chick: Twitter](https://twitter.com/Nextclouders)
 
 
-## Future
-
-:crystal_ball: [Roadmap](https://github.com/nextcloud/desktop/milestones?direction=asc&sort=due_date&state=open)
