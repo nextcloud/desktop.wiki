@@ -68,7 +68,7 @@ Control-clicking, two-finger clicking, or right-clicking on a Finder item will p
 
 * File sharing (if supported by server)  
 
-<img width="1260" alt="macosvfs-file-locking" src="https://github.com/user-attachments/assets/7d58175c-2d27-4cf5-b890-66a777541657">
+![macosvfs-file-sharing png](https://github.com/user-attachments/assets/c90e4328-b747-4943-8e7b-2363e880b5d4)
 
 # Configuration
 
