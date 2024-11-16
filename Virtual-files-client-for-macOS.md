@@ -64,17 +64,17 @@ Control-clicking, two-finger clicking, or right-clicking on a Finder item will p
 
 * File locking (if supported by server)
 
-<img width="1260" alt="macosvfs-file-locking" src="https://github.com/user-attachments/assets/bc2dd912-ac28-4512-902c-4263759ad9de">
+<img width="1260" alt="macosvfs-file-locking" src="https://github.com/user-attachments/assets/65bb77b8-65aa-4348-9a8d-fb0a40ee2173">
 
 * File sharing (if supported by server)  
 
-![macosvfs-file-sharing png](https://github.com/user-attachments/assets/0e2762ba-798a-44fa-ba27-9a6a5a2660da)
+<img width="1260" alt="macosvfs-file-locking" src="https://github.com/user-attachments/assets/7d58175c-2d27-4cf5-b890-66a777541657">
 
 # Configuration
 
 Virtual files-related settings can be adjusted on a per-account basis via the Nextcloud desktop client's settings window.
 
-<img width="677" alt="macosvfs-settings" src="https://github.com/user-attachments/assets/51f81446-f5bc-4b1d-a736-ba371098d231">
+<img width="677" alt="macosvfs-settings" src="https://github.com/user-attachments/assets/ca6c065a-e97f-4fd0-8cb4-533e2c731a71">
 
 The virtual files section offers a number of options relevant to virtual files interaction:
 * Enable/disable virtual files for the target account
