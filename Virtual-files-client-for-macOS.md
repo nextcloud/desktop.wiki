@@ -17,13 +17,9 @@ Unlike on Windows, virtual files support on macOS is provided by a separate clie
 * Automatic synchronisation of remote changes
 * More!
 
-<details>
-
-<summary><b>Note on server configuration for remote change detection</b></summary>
-
-To improve remote change detection, we recommend enabling the `notify_push` app on your Nextcloud server. This app will notify the desktop client of changes on the server as soon as they happen, reducing the time it takes for the client to detect changes. This will also eliminate the need for the desktop client to continuously poll the server for changes.
-
-</details>
+> [!Tip]  
+> **Server configuration for remote change detection**  
+> To improve remote change detection, we recommend enabling the `notify_push` app on your Nextcloud server. This app will notify the desktop client of changes on the server as soon as they happen, reducing the time it takes for the client to detect changes. This will also eliminate the need for the desktop client to continuously poll the server for changes.
 
 # Installation and initial setup
 
@@ -31,12 +27,9 @@ The virtual files client is distributed as an installer package that resembles t
 
 The virtual files desktop client is interchangeable with the classic sync desktop client. This means your existing accounts and settings will carry over to this client and vice-versa, should you ever decide to go back to the classic sync client. This includes any pre-existing standard sync folders, as the virtual files client also supports classic sync.
 
-<details>
-<summary><b>Note on Finder integration for classic sync folders</b></summary>
-
-Due to technical limitations in macOS we are unable to provide integration in Finder for both classic sync folders and virtual file sync folders. Classic sync folders in the virtual files client will therefore not have Finder integrations such as sync state icons or context menu actions.
-
-</details>
+> [!Warning]  
+> **Finder integration for classic sync folders**  
+> Due to technical limitations in macOS we are unable to provide integration in Finder for both classic sync folders and virtual file sync folders. Classic sync folders in the virtual files client will therefore not have Finder integrations such as sync state icons or context menu actions.
 
 Any existing or newly-configured accounts will have virtual files automatically enabled. On macOS, each account's virtual files live under their own domain, separate from any pre-existing classic sync folders. These domains can be found listed under the "Locations" group in the Finder sidebar.
 
