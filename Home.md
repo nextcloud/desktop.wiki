@@ -29,6 +29,6 @@ Enterprise? Public Sector or Education user? You may want to have a look into ou
 ## Get in touch
 - [:clipboard: Forum](https://help.nextcloud.com)
 - [:busts_in_silhouette: Facebook](https://facebook.com/Nextclouders)
-- [:hatching_chick: Twitter](https://twitter.com/Nextclouders)
+- [🐘 Mastodon](https://mastodon.xyz/@nextcloud)
 
 
