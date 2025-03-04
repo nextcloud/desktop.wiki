@@ -2,7 +2,7 @@
 
 Virtual file-based synchronisation for Nextcloud desktop users is now available on macOS.
 
-Unlike on Windows, virtual files support on macOS is provided by a separate client version. This allows us to maintain the best possible experience for classically-synced files, including sync status integration and context menu actions, for users who want to keep using this sync method. Just like our classic sync client, the macOS virtual files client is released alongside the desktop client for Windows and Linux, and will benefit from regular bug-fix and feature updates that improve the user experience.
+Unlike on Windows, virtual files support on macOS is provided by a [separate client version](https://nextcloud.com/install/#desktop-files). This allows us to maintain the best possible experience for classically-synced files, including sync status integration and context menu actions, for users who want to keep using this sync method. Just like our classic sync client, the macOS virtual files client is released alongside the desktop client for Windows and Linux, and will benefit from regular bug-fix and feature updates that improve the user experience.
 
 ## Supported features
 
